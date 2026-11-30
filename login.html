@@ -2,23 +2,111 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <title>Login Sistem Peminjaman</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Peminjaman Ruangan</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eaf2f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: white;
+            width: 360px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #234567;
+        }
+
+        p {
+            text-align: center;
+            color: #666;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 7px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 8px;
+            background: #315f8c;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #234567;
+        }
+
+        .link {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        a {
+            color: #315f8c;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Login Sistem Peminjaman Ruangan</h1>
+    <div class="container">
 
-    <form>
-        <label>Username:</label><br>
-        <input type="text" placeholder="Masukkan username">
-        <br><br>
+        <h1>Login</h1>
+        <p>Sistem Peminjaman Ruangan</p>
 
-        <label>Password:</label><br>
-        <input type="password" placeholder="Masukkan password">
-        <br><br>
+        <form>
+            <label>Username</label>
+            <input type="text" placeholder="Masukkan username">
 
-        <button type="button">Login</button>
-    </form>
+            <label>Password</label>
+            <input type="password" placeholder="Masukkan password">
+
+            <button type="button">Login</button>
+        </form>
+
+        <div class="link">
+            <p>Ingin mengajukan peminjaman?</p>
+            <a href="form-peminjaman.html">
+                Buka Form Peminjaman
+            </a>
+        </div>
+
+    </div>
 
 </body>
 </html>
